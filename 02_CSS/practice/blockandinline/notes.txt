@@ -1,0 +1,7 @@
+block element:-block element screen ka 100% width by default leleta hai. isliye agar humne ek naya element banaya us block element ke baad toh vo element us block element ke niche aayega.
+inline element:-agar humne ek se jyada inline element banaya toh saare element ek hi line mein aayenge .  re
+hum block element ko width aur height dono desakte hai.
+hum block element ko width aur height dono naahi desakte hai.vo support nahi karta.
+hum display inline property ka use karke element ko block se inline mein convert kar sakte hai .
+agar humne display block property use kiya ko hum inline element block element mein convert hi jayega.
+agar humne display inline-block property use kiya toh hum element ko width height property desakte hai aur sath hi sath element ko ek line mein la sakte hai 

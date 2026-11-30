@@ -1,0 +1,134 @@
+words vs keywords
+js mein aise words jinse kuch ho sakta hai vo saare words js ke keywords hai.keywords vo hote hai jiska koi meaning hota.
+hume variable mein data ko store karke rakhna padhta hai thodi deer ke liye.
+var, let, const-line-by-line comparision.
+var a;
+var a=12;
+let a; 
+let a=12;
+const a=12;
+declaration & initialization
+var a; :- declare karna,jab humne ek variable banaya lekin usse koi value nahi diye toh declaration bolte hai. 
+var a=12; :-declare and initiaslize karna.initiaslize ka matlab hota hai pehli value dena.And the same happens with let as well.
+(jab bhi hum variable ko var se initiaslize karte hai tab vo usse window mein add karta hai.aur yeh humesha function scoped hota hai.
+hum isse phir se declare kar sakte hai same name se and error nahi aayega)
+(We use let when we want to declare a variable whose value can be changed later.let will protect us from interesting error jo aa sakte hai.let jyada secure hai.
+var mein hum ek variable ko ek se jyada baar initiaslize kar sakte hai. lekin let se nahi kar sakte kyunki vo usse hone wali error se protect karta hai. )
+(const us cheez mein use hota hai hume pehle se hi pata hota hai ki uski value nahi badalegi.
+const discount=12.)
+SCOPE(global, block, functional )
+aisa variable jo kisi bhi curly bracket ke andar nahi hai usko global scope variable kehte hai.Global matlab pure code mein kahin bhi use ho sakta hai aur pure code access kar sakte hai
+var blocked scoped nahi hota vo function scoped hota hai.function scoped ka matlab hota hai ki hum function ke ander usko ko access kar sakte hai
+lekin let blocked scoped hota hai.let humesha apne parent blacket mein use hota hai.blocked code sirf hum jahan par bhi curly blacket lage hai uske andar hi hum access kar sakte hai.
+//reassignment & redeclaration
+reassignment:-reassignment ka matlab hota hai ki vapis se value dena.
+redeclaration:-redeclaration ka matlab hota hai vapis se declare karna.Yadi humne var ko same naam se phir se declare ki kiya toh usko redeclaration kehte hai. redeclaration is possible with var but it is not possible with let.let prevents accidental redeclaration, making JavaScript code safer and easier to maintain.
+
+
+In JavaScript, we cannot redeclare a let variable in the same scope because let is designed to prevent accidental variable declarations and naming conflicts.
+1. Example of redeclaring let
+let age = 20;
+let age = 25;  // Error
+
+
+Output:
+SyntaxError: Identifier 'age' has already been declared
+
+
+Why? Because JavaScript already knows that age exists in the current scope. Declaring it again creates a naming conflict.
+2. But we can reassign a let variable
+let age = 20;
+age = 25;
+
+console.log(age);
+
+
+Output:
+25
+
+
+Here, we are changing the value, not declaring the variable again.
+3. What about different scopes?
+We can declare the same let variable in different blocks.
+let age = 20;
+
+{
+    let age = 25;
+    console.log(age);
+}
+
+console.log(age);
+
+
+Output:
+25
+20
+
+
+This works because both variables belong to different scopes.
+
+// Temporal Dead Zone
+  Utna area jitne mein js ko pata toh hai ki variable exist karta hai par vo apne ko value nahi de sakta. variable banene ke upar ka jitna space hai vo Temporal Dead Zone hota hai uss variable ka. yeh let mein aur const mein hota hai lekin var mein nahi hota.
+
+  The Temporal Dead Zone (TDZ) does not apply to var because var is initialized with undefined during the creation phase of its execution context.
+
+Let's understand it step by step.
+1. What is Temporal Dead Zone (TDZ)?
+TDZ is the time between entering a scope and the point where a let or const variable is declared and initialized.
+
+During this period, we cannot access that variable.
+2. Example with let
+console.log(a);  // ReferenceError
+
+let a = 10;
+
+console.log(a);  // 10
+
+
+Why does this happen?
+- JavaScript knows that a exists.
+- But a is not initialized yet.
+- Accessing it before initialization causes a ReferenceError.
+3. Example with var
+console.log(a);  // undefined
+
+var a = 10;
+
+console.log(a);  // 10
+
+
+Why does this work?
+
+Because var is:
+- Hoisted to the top of its function or global scope.
+- Automatically initialized with undefined.
+- Accessible even before its declaration line executes.
+
+
+4. Remember this concept
+How JavaScript treats variables
+var
+Declaration → Initialized with undefined → Code execution
+
+let / const
+Declaration → TDZ → Initialization → Code execution
+
+
+Interview answer: TDZ does not apply to var because it is automatically initialized with undefined during the creation phase, whereas let and const remain uninitialized until their declaration is evaluated. 
+
+// Hoisted impact per type
+Hoisting:-ek variable ko jab js mein banate hai toh vo variable do hisso mein toot jaata hai and uska declare part upar chala jaata hai and uska initialization part neeche reh jaata hai.
+do hisse yeh hote hai
+var a=12;   yeh variable ki line aise tootti hai
+[
+  var a=undefined; yeh wala code top pe chala jaata hai. 
+  a=12;
+]
+let a=undefined;
+console.log(a);
+a=12;
+var :-hoist:-undefined
+let :-hoist:-X
+const :-hoist:-X
+
+

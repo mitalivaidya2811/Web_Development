@@ -1,0 +1,5 @@
+display flex:-hum display flex humesha parent div ko denge.
+aur jaise hi hum parent ko denge toh uske andar ke element left to right align ho jayenge.
+jaise hi hum div ko display flex dete hai vaise hi do axis active ho jata hai.
+1:main axis= x-axis- yadi hume element ko x-axis mein move karana hai toh hum justify content.
+2: cross-axis= y-axis-yadi hume element ko y-axis mein move karana hai toh hum align-item.

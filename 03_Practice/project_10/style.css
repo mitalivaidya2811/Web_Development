@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+}
+#nav{
+    width: 100%;
+    height: 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+    background-color:rgb(234, 230, 230);
+}
+#nav #menu{
+    height: 100%;
+    display: flex;
+    margin-left: 50px;
+    align-items: center;
+    gap: 40px;
+}
+#menu a{
+    color: black;
+    text-decoration: none;
+}
+.button{
+    height: 38px;
+    width: 140px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+}
+.button p{
+    font-size: 20px;
+}
+#main #section1{
+    width: 100%;
+    height: 95%;
+   
+}
+#section1 #top{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 55%;
+}
+#top #live{
+    margin-top: 20px;
+    height: 45px;
+    width: 230px;
+    border: 2px solid black;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#top #main_text{
+    height: 180px;
+    width: 50%;
+}
+#main_text h1{
+    font-size: 70px;
+    font-weight: 500;
+    text-align: center;
+}
+#top #para{
+    width: 100%;
+    text-align: center;
+    height: 60px;
+}
+#buttons{
+    display: flex;
+    gap: 20px;
+}
+#buttons #button2{
+    height: 38px;
+    width: 180px;
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+}
+#section1 #bottom{
+    height: 47%;
+    width: 100%;
+    display: flex;
+}
+.cards{
+    height: 250px;
+    width: 250px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 10px 30px 50px #b1b1b1;
+    border: 10px solid #b1b1b1;
+}
+#bottom #card1{
+    transform: rotate(-10deg);
+    margin-left: 390px;
+    z-index: 1;
+    background-image: url(https://media.licdn.com/dms/image/v2/D5612AQFncfZ6svSU9Q/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1684263430880?e=2147483647&v=beta&t=rvD_YaoUpVdi_IVANf4dCrHAfy5A-xahyLrOHP8tG8A);
+    background-position: center;
+    background-size: cover;
+}
+#bottom #card2{
+    transform: rotate(2deg);
+    z-index: 2;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzWjgru7yw2dNsnL1A_mCC80g8LkYKRUHgwH2MqbyPPg&s=10);
+    background-position: center;
+    background-size: cover;
+    margin-left: -70px;
+}#bottom #card3{
+    z-index: 3;
+    transform: rotate(10deg);
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi6hxHaTH5rrWy25pRos5IcXBc3T8bkxaggW-UmKdDIv0ypKcTzb6QGns&s=10);
+     background-position: center;
+    background-size: cover;
+    margin-left: -70px;
+}#bottom #card4{
+    z-index: 4;
+    transform: rotate(-10deg);
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRtOJVLCPK6JEL03zaFylNOSHWBFSFY7AmmsaQ7bLyGON52C-HKFOa4lWp&s=10);
+    background-position: center;
+    background-size: cover;
+    margin-left: -70px;
+}
+

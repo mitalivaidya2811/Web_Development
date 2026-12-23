@@ -131,4 +131,213 @@ var :-hoist:-undefined
 let :-hoist:-X
 const :-hoist:-X
 
+var functions ki respect karta hai vo function ke andar kahin bhi use ho sakta hai aur curly bracket ki respect nhi karta yadi humne var ko curly bracket ke andar initialize kare hai toh vo var ko curly bracket ke bhi use ho sakta hai.
+lekin let curly blacket ki respect karta vo curly bracket ke andar hi use ho sakta uske bahar nahi use ho sakta 
 
+const mein hum value ko property ke sath update kar sakte hai lekin equals to ka use karke reassign nahi kar sakte.
+
+
+DATA TYPES:
+
+data types do type ke hote hai
+primitive:-aisa data jo bracket ke andar nahi aate hai usko primitive bolte. aisi saari values jinko copy karne par tumhe ek real copy mil jaaye.
+String,number,boolean,null,undefined,symbol,bigInt.
+
+Reference:-aisa data jo bracket ke andar aate hai usko primitive bolte hai .inko copy karne par real copy nahi milegi but apne ko Reference milega parent ka
+arrays[],objects{},functions()
+'':-single quotes
+"":-double quotes
+``:-backticks
+
+String:-single quotes,double quotes,backticks ke andar ke wraped data ko String bolte hai.
+12,12.3:-number
+true and false:-boolean
+null ka matlab hai humne jaan buj kar koi value nahi di. null hum dete hai 
+let selectedStudent = null;
+undefined ka matlab hai ki humne ek variable banaya aur usey value nahi di toh jo value by default mili hai vo undefined hai. undefined hume milti hai jisse JavaScript engine deta hai.
+let a;
+
+symbol:- unique immutable val
+future mein hum koi libraries use karenge ab is case mein un libraries mein kai baar kuch fields hoti hai jinse similar hum bhi bana dete hai aur galti se humari banaai hui fields us library ki original fields ko change kar deta hai.
+let u1=Symbol("uid);
+
+dynamic typing:- JavaScript mein static typing nahi hai and yahan par hai dynamic typing jiska matlab hai ki hum data ko change kar sakte hai kyunki yahan par dynamic data types hai 
+var a= 12;
+a= "true";
+
+typeof quirks:-(e.g.,typeof null==='object')
+
+type coercion(== vs ===):-concept jismein aapka ek type automatically convert ho jaayega
+truthy vs falsy values
+
+falsy values:-0,null,undefined,NaN, document.all
+rest all:- true
+
+OPERATOR:
+
+Arithmatic,comparision,logocal,assignment,unary,ternary
++,-,/,*,%,**
+
+Arithmatic OPERATOR:
++:-add bhi karta hai concatinate bhi karta hai.do number ko add karta hai aur Strings ko concatinate karta hai yadi hum String ke sath number ko jode toh vo add karne vajaye concatinate karega.
+1+2=3;
+"ha"+"rsh"="harsh";
+"2"+1=21;
+
+-:- yeh minus karta hai
+/:- yeh divide karta hai
+*:- yeh multiply karta hai
+%:- yeh remainder deta hai
+**:- yeh power ka sign hota hai
+
+comparision OPERATOR:
+==:-yeh sirf value ko check karta uska data type nahi check karta.not Strict comparision
+    12=="12" true
+===:-yeh value ke sath uska data type bhi check karta.Strict comparision
+    12=="12" false
+!=:-not Strict comparision
+!==:-Strict comparision
+>=
+<=
+<
+>
+
+assignment OPERATOR:
+=:- is ka matlab hota hai value dalna is hum assignment OPERATOR bolte hai
++=
+-=
+*=
+/=
+%=
+
+logical OPERATOR:
+&&(AND):-ismein yadi dono conditions true honge tab hi final result true hoga 
+||(OR):-ismein yadi koi ek conditions bhi true ho gayi toh final result bhi true ho jaayega
+!true:-false
+!false:-true
+
+unary:-
+yadi String ke samne + OPERATOR lagaye toh vo String ko number mein convert kar deta hai
++,-, typeof,!,++,--
+typeof ke aage hum jo bhi likhenge toh vo uska type bata deta hai .typeof null ka arrays ka type galat batata hai.
+jaise typeof 12='number'
+preincrement(++a):-yeh pehle value ko update karta hai phir print karta hai.
+postincrement(a++):-yeh pehle value ko print karta hai phir update karta hai.
+
+
+ternary OPERATOR:
+?:
+12>13? console.log("true") : console.log("false")
+instanceof:-ka matlab hota vanshaj. instanceof variable ko check karta hai ki vo iss identity ka part ya iss identity se juda hai.instanceof humesha Reference values mein kaam karta hai 
+ex. let b={}
+b instanceof object
+true
+
+Loops:-computer mein repeat karne ko loop kehte hai
+1 1 1 1 1 1 1 1
+1 2 3 4 5 6 7 8
+FOR LOOP
+kahan se jana hai->kahan tak jana hai ->kaise jana hai->FOR Loops
+1-50 TAK JANA HAI increse by 1 karke
+WHILE LOOP
+kahan se jana hai->kab rukhna hai ->kaise jana hai. jab pata nahi hota ki condition kab mil jaaye 
+ex- tab tak chalna jab tak hello na aa jaye 
+
+functions:
+what Why How
+agar humne koi code likh diya toh vo turant chal jata HAI.isliye hu functions ka use karte taki uss function ka code tab hi chale humne usse call kiya ho.hum ek function ko kai baar call kar sakte hai jisse hume kam lines of code lagenge 
+ex:-
+function hny(){
+  console.log("Happy New Year")
+}  
+hny();
+kisko function declaration aur statement kehte hai
+
+ex:
+let hny=function(){
+  console.log("Happy New Year")
+}
+hny();
+yahan par variable ka naam  hi function ka naam hai.isko function expression kehte hai.
+
+//fat arrow function 
+let fuc=()=>{
+    console.log(heeeee);
+}
+fuc();
+
+parameters and arguments
+function add(v1,v2){
+    console.log(v1+v2);
+}
+add(1,2);
+parameters:-function word ke bracket mein jo values aati hai usse parameters bolte hai.yahan par v1 aur v2 parameter hai 
+arguments:-jahan par function word nahi hota aur hum real values bhejte hai usse arguments bolte hai
+
+undefined aur undefined ko add karenge toh NAN milta hai jiska matlab hai not a number 
+
+jab arguments bohot sare ho toh hume utne hi parameter banane padenge isse bachne ke liye hum rest ka use karte hai ...
+... ko rest bhi kehte hai spread bhi kehte hai
+
+... agar functions ke parameter space mein lage toh vo rest OPERATOR hai aur agar vo arrays aur objects mein lage toh vo spread OPERATOR hai
+
+
+return value aur early return value:
+
+return ka hai jahan se aaye hai wahi daal denge. return humesha functions ke andar se hi hoga 
+
+first class functions :-mein functions ko values ki tarah treat kar sakte hai .yeh ek concept ki jaise hum values ko use hai vaise hi hum functions ko use kar sakte hai
+let abcd=function(){
+
+}
+
+higher order function:-yeh vo function hota hai jo ki return ek function ya phir acccept kare ek function apne parameter mein
+
+pure vs impure functions :-
+aisa function jo ki bahar ki value ko na badle vo hai pure function.
+ex:- 
+let a = 12;
+function abcd(){
+  console.log("hey");
+}
+aisa function jo ki bahar ki value ko badle vo hai impure function
+let a = 12;
+function abcd(){
+   a++;
+}
+
+closure:-ek function jo ki return kare ek aur function aur return hone wala function humesha use karega parent function ka koi variable
+function abcd (){
+  let a=12;
+  return function(){
+    console.log(a);
+  }
+}
+
+lexical scoping:-matlab unki physical position ka scope kitna hai 
+function abcd(){ // yahan par a ko abcd ke andar use kar sakte uske bahar nahi use kar sakte
+    let a = 12;
+    function defg(){  // yahan par b ko defg ke andar use kar sakte uske bahar nahi use kar sakte
+        let b=13;
+        function ghij(){ // yahan par c ko ghij ke andar use kar sakte uske bahar nahi use kar sakte
+        let c=14;
+        }
+    }
+}
+
+IIFE(immediately invoked function expressions):-
+(function(){
+  console.log("hey");
+})();
+
+Hoisting differences between declaration and expression:function declaration mein hum Hoisting kar sakte lekin function expression mein hum Hoisting nahi kar sakte.
+//function declaration
+abcd(); 
+function abcd(){
+    console.log("hey");
+}
+//function expression
+abcd(); 
+let abcd=function(){
+    console.log("hey");
+}

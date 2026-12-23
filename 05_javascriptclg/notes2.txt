@@ -1,0 +1,471 @@
+machine - is a dummy device , we can give commands to the machine 
+for do some task..
+
+also a electronic device , (binary number (0,1));
+
+
+translator - it convert human language to  machine language and
+also convert machine language to human language 
+
+1. Introduction
+Programming is the process of giving instructions to a computer to perform a particular task.
+
+The history of programming explains how programming languages developed over time, from simple machine instructions to modern languages like C, C++, Java and Python.
+
+Programming has made computers easier to use, faster and more powerful.
+2. History of Programming Languages
+The development of programming languages is divided into different generations.
+1. First Generation Language (1GL) – Machine Language
+- It is the oldest programming language.
+- It uses only binary digits (0 and 1).
+- It is directly understood by the computer.
+- It is very difficult for humans to write and understand.
+- It does not require a translator.
+Example: 10101010
+2. Second Generation Language (2GL) – Assembly Language
+- Assembly language was developed to make programming easier than machine language.
+- It uses short words and symbols called mnemonics.
+- It is easier to understand than machine language.
+- An assembler is used to convert it into machine language.
+Examples: ADD, SUB, MOV.
+3. Third Generation Language (3GL) – High-Level Language
+- These languages are easier for humans to read, write and understand.
+- They use English-like words and mathematical symbols.
+- They are used to develop software and applications.
+- A compiler or interpreter is required to translate them into machine language.
+Examples: C, C++, Java, Python.
+4. Fourth Generation Language (4GL)
+- These languages are designed to make programming easier and faster.
+- They require fewer instructions to perform a task.
+- They are commonly used for database management and report generation.
+Examples: SQL, MATLAB.
+5. Fifth Generation Language (5GL)
+- These languages are mainly related to Artificial Intelligence (AI).
+- They focus on solving problems using logic and given conditions.
+- They are used in AI and expert systems.
+Examples: Prolog.
+3. Important Events in the History of Programming
+Year	Development
+1843	Ada Lovelace wrote an early computer algorithm.
+1940s	Machine language was used.
+1950s	Assembly and early high-level languages developed.
+1957	FORTRAN was developed.
+1959	COBOL was developed.
+1972	C language was developed by Dennis Ritchie.
+1985	C++ became available.
+1991	Python was released.
+1995	Java and JavaScript were introduced.
+
+4. Popular Programming Languages
+Some popular programming languages are:
+- C: Used for system programming.
+- C++: Used in game development and software development.
+- Java: Used for software, web and application development.
+- Python: Used in AI, machine learning and data science.
+- JavaScript: Used to make websites interactive.
+5. Importance of Programming
+1. It helps us solve real-world problems.
+2. It makes work faster and easier.
+3. It helps in developing websites and applications.
+4. It is used in artificial intelligence and robotics.
+5. It reduces human effort and saves time.
+6. It helps automate repetitive tasks.
+6. Conclusion
+Programming has developed from simple machine language to advanced high-level languages. Today, programming is an important part of technology. It is used in almost every field, such as education, banking, healthcare, business and artificial intelligence.
+
+Quick Revision
+Five generations of programming languages
+1. 1GL – Machine Language
+   
+   Binary digits (0 and 1).
+2. 2GL – Assembly Language
+   
+   Mnemonics (ADD, SUB, MOV).
+3. 3GL – High-Level Language
+   
+   C, C++, Java, Python.
+4. 4GL – Fourth Generation
+   
+   SQL, MATLAB.
+5. 5GL – Fifth Generation
+   
+   AI and logic-based programming, such as Prolog.
+
+   high - mid - low - 
+
+   1. Low-Level Language
+Definition: Low-level language is a programming language that is closer to computer hardware and difficult for humans to understand.
+
+Features:
+- It is machine-dependent.
+- It is difficult to write and understand.
+- It executes very fast.
+- It provides direct communication with computer hardware.
+Types:
+- Machine Language (0 and 1)
+- Assembly Language (ADD, SUB, MOV)
+Example: 10101010
+2. Middle-Level Language
+Definition: Middle-level language is a programming language that supports both low-level and high-level programming features.
+
+Features:
+- It supports hardware-level programming.
+- It also supports user-friendly programming.
+- It is useful for system software development.
+- It provides a balance between hardware control and programming convenience.
+Example: C Language.
+3. High-Level Language
+Definition: High-level language is a programming language that is easy for humans to read, write and understand because it uses English-like words.
+
+Features:
+- It is easy to learn and understand.
+- It is mostly machine-independent.
+- It requires a compiler or interpreter for translation.
+- It is used to develop software, websites and applications.
+Examples: Java, Python, C++, JavaScript.
+
+
+compilor - ye pure code ko ek saath read krta hai or ek saath execute 
+bhi krta hai  
+
+interpretor - ye code ko line by line read krta hai or line by line 
+execute bhi krt hai !
+
+Definition: A machine is an electronic device that takes input, processes data, stores information and produces output according to given instructions.
+Machine language is the lowest-level programming language that is directly understood and executed by a computer. It uses only binary digits (0 and 1).
+
+
+what is program:-A program is a collection of instructions given to a computer to complete a particular task.
+
+What is programming:-Programming is the process of giving instructions to a computer to perform a particular task.
+
+
+we can give command/instruction by write some programe and this programe
+can be in (c, c++, java, python , javaScript).... are called Programming
+
+Scripting language :-A scripting language is a type of programming language used to write scripts that automate tasks and control the execution of programs or applications.
+
+History of JavaScript
+1. Introduction
+JavaScript is a high-level, interpreted programming language used to make websites interactive and dynamic.
+
+JavaScript was developed by Brendan Eich in 1995 at Netscape Communications.
+2. History of JavaScript
+The history of JavaScript can be understood through the following points:
+
+1. 1995 – Creation of JavaScript: JavaScript was created by Brendan Eich in just 10 days at Netscape.
+
+2. Mocha: Initially, JavaScript was named Mocha.
+
+3. LiveScript: Later, its name was changed from Mocha to LiveScript.
+
+4. JavaScript: In December 1995, it was renamed JavaScript for marketing purposes.
+
+5. 1996 – Microsoft JScript: Microsoft introduced its own version of JavaScript called JScript for Internet Explorer.
+
+6. 1997 – ECMAScript: JavaScript was standardized by ECMA International. Its official standard name became ECMAScript.
+
+7. 2009 – Node.js: Node.js was introduced, allowing JavaScript to run outside web browsers, especially on servers.
+
+8. 2015 – ES6: A major update called ES6 (ECMAScript 2015) was released. It introduced important features such as let, const, arrow functions and classes.
+
+9. Present: Today, JavaScript is widely used in website development, mobile applications, games and server-side development.
+3. JavaScript History Timeline
+1. 1995 – JavaScript created
+   
+   Developed by Brendan Eich.
+2. Mocha
+   
+   First name of JavaScript.
+3. LiveScript
+   
+   Second name of JavaScript.
+4. December 1995 – JavaScript
+   
+   Final name adopted.
+5. 1997 – ECMAScript
+   
+   JavaScript standardization.
+6. 2009 – Node.js
+   
+   JavaScript outside browsers.
+7. 2015 – ES6
+   
+   Major update of JavaScript.
+
+4. Important Facts
+Question	Answer
+Who developed JavaScript?	Brendan Eich
+When was it developed?	1995
+Where was it developed?	Netscape
+First name	Mocha
+Second name	LiveScript
+Final name	JavaScript
+Official standard	ECMAScript
+Major update	ES6 (2015)
+
+
+Keywords :-Keywords are reserved words in a programming language that have predefined meanings and specific purposes. They cannot be used as identifiers (such as variable or function names).
+Keyword	Use
+var     	Declares a variable.
+let	        Declares a block-scoped variable.
+const	    Declares a constant variable.
+if	        Checks a condition.
+else	    Executes when the if condition is false.
+for	        Creates a loop.
+while	    Repeats code while a condition is true.
+function	Declares a function.
+return	    Returns a value from a function.
+break	    Stops a loop or switch.
+continue	Skips the current loop iteration.
+class	    Declares a class.
+new	        Creates an object.
+
+
+variable - value should be varies 
+note - ye loyal nhi hota 
+
+syntax - set of rules  
+
+
+comments - hm code ko more readblity dene ke liye comments use krte hai 
+
+comments ko complier read to karega lekin execute nhi krta karega!..
+1 - single line - // 
+2 - multi line -  /* code */.
+
+
+notes - javaScript mai hamne data type define nhi krna padta hai 
+sirf hame batana hota hai ki value variable hoga ya constant
+
+int a = 34; 
+
+Instructions:-Instructions in JavaScript are statements or commands written in a program that tell the computer to perform a specific task.
+Types of Instructions in JavaScript
+1. Declaration Instructions: Used to declare variables.
+   
+   Example:
+   let age = 20;
+2. Assignment Instructions: Used to assign values to variables.
+   
+   Example:
+   age = 25;
+3. Conditional Instructions: Used to make decisions based on conditions.
+   
+   Example:
+   if (age >= 18) {
+       console.log("Adult");
+   }
+4. Looping Instructions: Used to repeat a block of code.
+   
+   Example:
+   for (let i = 1; i <= 5; i++) {
+       console.log(i);
+   }
+5. Function Instructions: Used to create reusable blocks of code.
+   
+   Example:
+   function greet() {
+       console.log("Hello");
+   }
+6. Output Instructions: Used to display information.
+   
+   Example:
+   console.log("Hello World");
+3. Example of Instructions
+let a = 10;
+let b = 20;
+let sum = a + b;
+
+console.log(sum);
+
+
+Output:
+30
+
+Types of Operators Based on Operands
+An operand is a value or variable on which an operator performs an operation.
+
+There are three types:
+A. Unary Operator
+Definition: A unary operator is an operator that works on only one operand.
+
+Examples:
+let a = 10;
+
+console.log(++a);
+console.log(-a);
+
+
+Examples of unary operators:
+- ++ (Increment)
+- -- (Decrement)
+- ! (Logical NOT)
+- typeof (Type checking)
+B. Binary Operator
+Definition: A binary operator is an operator that works on two operands.
+
+Example:
+let a = 10;
+let b = 20;
+
+console.log(a + b);
+
+
+Output: 30
+
+Examples:
+- + (Addition)
+- - (Subtraction)
+- * (Multiplication)
+- / (Division)
+- == (Equality)
+C. Ternary Operator
+Definition: A ternary operator is an operator that works on three operands. It is also called the conditional operator.
+
+Example:
+let age = 20;
+
+let result = age >= 18 ? "Adult" : "Minor";
+
+console.log(result);
+
+
+Output: Adult
+
+The ternary operator uses three parts:
+- Condition
+- Value if condition is true
+- Value if condition is false
+
+how to write variable :
+syntax - 
+var a = 45; - global scope || old 
+let b = 45; - local/block scope || ES6
+const c = 67; block scope
+
+1. var
+Definition: var is a keyword used to declare variables whose values can be changed and which can be redeclared.
+
+Example:
+var age = 20;
+age = 25;
+
+console.log(age);
+
+
+Output: 25
+2. let
+Definition: let is a keyword used to declare variables whose values can be changed but cannot be redeclared in the same scope.
+
+Example:
+let age = 20;
+age = 25;
+
+console.log(age);
+
+
+Output: 25
+3. const
+Definition: const is a keyword used to declare variables whose bindings cannot be reassigned or redeclared.
+
+Example:
+const age = 20;
+
+console.log(age);
+
+
+Output: 20
+
+we cannot reassign a new value to a const variable.
+
+Variable Declaration:-Variable declaration is the process of creating a variable by specifying its name using a declaration keyword.
+let age;
+
+
+Here:
+- let = Declaration keyword.
+- age = Variable name.
+- No value is assigned yet.
+2. Variable Initialization:- Variable initialization is the process of assigning an initial value to a variable at the time of its declaration.
+Example:
+let age = 20;
+
+
+Here:
+- let = Declaration keyword.
+- age = Variable name.
+- 20 = Initial value.
+
+
+
+Data types:-: A data type defines the type of data that a variable can store and the kind of value it represents in a program.
+1:-primitive :-Primitive data types store simple values.
+
+JavaScript has 7 primitive data types:
+Data Type	Meaning	Example
+Number:	Numeric values	let a = 10;
+String	:Text values	"let name = ""Ram"";"
+Boolean	:True or false	let x = true;
+Undefined:	Variable declared but not assigned a value	let a;
+Null	:Represents an intentional absence of value	let x = null;
+BigInt:	Very large integers	let n = 123n;
+Symbol:	Unique identifiers	let s = Symbol();
+
+2:-non-primitive:-Non-primitive data types are used to store collections of values or more complex data.
+ex:-object, array
+
+variable ke pehle hum no. nahi use kar sakte
+
+$ and _ ke koi symbol
+
+post increment : variable ki value ko pehle print karega then memory mein value ko update karega.
+pre increment pehle value ko update karega then value ko print karega
+
+
+comparision operator:-jab bhi ye operator evaluate hota toh yeh true ya false mei hi result ko print karega
+sighn:
+< :less than 
+> :greater than
+
+double equals to sirf value check karta hai vo data ka type check nahi karta 
+
+triple equals to value ke sath value ka data type check karta hai
+
+not single equals to sirf value ko compare karke result dega 
+lekin not double equals to value ke sath value ke data type ko compare karte hue result print karega
+logical op:- agar humne kisi bhi logical operator ke output ko print karaya toh uska result always true aur false value mein aayega.
+note ke andar wali code tab hi execute hogi jab if ke andar ki condition true ho bina if koi bhi else statement nahi chala sakte ya nahi likh sakte.lekin bine else ka apne if wali statement likh sakte hai.
+
+
+while loop :-jab humne pata na ho ki start kab karna hai aur end kab karega .for Example:-user humari web site mein kab tak log in kareega.
+
+prompt():-ye user se input lene mein help karta hai 
+note:-ye function input ko always String mein dete hai or agar hume number chahiye toh hume type casting kerna padega like number().
+ek datatype ko dusre  datatype mein change karne ko typecasting kehte hai.
+iteration:-loop kitne baar chala usko iteration bolte hai
+
+Truthy and Falsy Values in JavaScript
+1. What are Truthy and Falsy Values?
+In JavaScript, every value has a Boolean behavior when evaluated inside a condition.
+
+There are two types of values:
+1. Truthy Values: Values that behave like true in a Boolean context.
+2. Falsy Values: Values that behave like false in a Boolean context.
+JavaScript automatically converts values into Boolean when they are used in conditions. This process is called Boolean Coercion.
+jab bhi nested loop use karte hai ,
+toh jo inner loop hota hai ,agar i/c usko ek baar terminate kar de toh i/c inner ki sari value or iteration bhul jata hai ...a
+
+String:-collection/Set of characters  
+String is a primitive data type ina javaScript;
+notes -hm String mai array to nahi banate lekin hm iske andar ke sare character ko by using index ek ek char ko print karwa sakte hai.
+
+primitive:-agar hum primitive ka data ka copy banaye toh ye hum humne real copy bana ke dega aur copy data koi bhi changes kare toh real data mein koi bhi changes nahi hoga 
+non-primitive:-agar hum non-primitive data ka copy banaye toh yeh hume data refrence bana kar dega or copy data mein koi bhi changes kare toh real data mei bhi changes ho jayenge!!
+Example:(github mein collaboration,caanva ka template ki share ki gayi link)
+
+
+
+
+
+
